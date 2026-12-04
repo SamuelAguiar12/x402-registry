@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Arc mainnet listings
+    url: https://github.com/X402blockchains/arc-x402-registry/issues/new/choose
+    about: Apply for an Arc project, API or facilitator.
+  - name: Solana mainnet listings
+    url: https://github.com/X402blockchains/x402-solana-registry/issues/new/choose
+    about: Apply for a Solana project or API.
