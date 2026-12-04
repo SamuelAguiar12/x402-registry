@@ -1,0 +1,81 @@
+name: Apply for a project or API listing
+description: Submit an AI agent, app, API or service without creating a fork or pull request.
+title: "[Listing] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Complete this form and select Submit new issue. A GitHub account is required, but no fork, code upload, payment or private access key is needed.
+        This is a public review request. Do not include credentials, private contact details or signed payment authorizations.
+        If you already applied, update that issue or pull request instead of submitting again.
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does the project do?
+      description: Give a short factual description and say whether it is an agent, app, API or other service.
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: logo
+    attributes:
+      label: Public logo URL
+      description: A working HTTPS image URL.
+    validations:
+      required: true
+  - type: textarea
+    id: docs
+    attributes:
+      label: Documentation and public support
+      description: Link your documentation or getting-started page and a public support channel.
+    validations:
+      required: true
+  - type: textarea
+    id: networks
+    attributes:
+      label: Networks and ownership evidence
+      description: Name supported mainnets and chain IDs. Link an official website, repository or announcement showing you represent the project.
+    validations:
+      required: true
+  - type: textarea
+    id: payments
+    attributes:
+      label: Payment integration
+      description: For paid services, provide the route and HTTP method, price, token contract or mint and decimals, recipient address, protocol version and scheme, facilitator, and discovery URL. For a non-payment project, write Not applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Settlement evidence and activity
+      description: Provide successful mainnet transaction links with matching redacted delivery evidence where available. Label operator tests. If evidence or activity is not available yet, say so; an incomplete payment review can remain pending. Never invent figures.
+    validations:
+      required: true
+  - type: textarea
+    id: previous
+    attributes:
+      label: Previous application or additional information
+      description: Link an existing application if relevant. Do not open a duplicate.
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I am authorized to submit these public project details and branding.
+          required: true
+        - label: I have not included secrets, private contact details or usable payment authorizations.
+          required: true
+        - label: I understand submission requires review and does not automatically approve or publish a listing.
+          required: true
