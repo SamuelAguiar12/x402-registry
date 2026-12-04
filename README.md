@@ -2,17 +2,23 @@
 
 # List your agent or app
 
-Bring your AI agent, app, API or payment facilitator to [X402blockchains](https://x402blockchains.com). Projects on Base, Solana, BNB Chain and other networks can apply.
+Bring your AI agent, app, API or payment facilitator to [X402blockchains](https://x402blockchains.com). Projects on Base, Solana, BNB Chain, Arc and other networks can apply.
 
-[Submit your project →](https://github.com/X402blockchains/x402-registry/new/main?filename=proposals/YOUR-PROJECT.md&value=%23%20Project%20name%0A%0A%23%23%20Basic%20details%0A-%20Project%20name%3A%0A-%20What%20does%20it%20do%3F%20%282%E2%80%933%20sentences%29%3A%0A-%20Type%3A%20AI%20agent%20%2F%20app%20%2F%20API%20%2F%20facilitator%0A-%20Official%20website%3A%0A-%20Logo%20URL%3A%0A-%20Documentation%20or%20getting-started%20link%3A%0A-%20Public%20support%20channel%3A%0A%0A%23%23%20Networks%20and%20activity%0A-%20Networks%3A%20Base%20%2F%20Solana%20%2F%20BNB%20Chain%20%2F%20other%20%28name%20it%29%0A-%20Public%20explorer%20or%20analytics%20link%2C%20if%20available%3A%0A-%20App%20contract%2Fprogram%20or%20receiving%20addresses%2C%20with%20their%20networks%2C%20if%20available%3A%0A-%20Proof%20that%20you%20represent%20the%20project%20%28official%20website%2C%20repository%20or%20public%20announcement%29%3A%0A%0A%23%23%20Payments%20%E2%80%94%20only%20if%20your%20product%20accepts%20payments%0AWrite%20%E2%80%9CNot%20applicable%E2%80%9D%20if%20it%20does%20not.%0A-%20Paid%20endpoint%20and%20HTTP%20method%3A%0A-%20Facilitator%20used%3A%0A-%20Payment%20scheme%2Fversion%3A%0A-%20Token%20contract%2Fmint%20and%20decimals%3A%0A-%20Successful%20payment%20transaction%20link%20for%20each%20supported%20network%3A%0A-%20Facilitator%20applicants%3A%20public%20supported%2Fverify%2Fsettle%20URLs%20and%20signer%2Frelayer%20addresses%3A%0A%0A%23%23%20Website%20application%0A-%20Website%20application%20reference%2C%20if%20you%20have%20one%3A%0A-%20Related%20issue%20or%20previous%20pull%20request%2C%20if%20any%3A%0A%0ADo%20not%20include%20private%20contact%20details%2C%20passwords%2C%20API%20keys%2C%20private%20keys%20or%20signed%20payment%20authorizations.%0A)
+[Apply with the project form →](https://github.com/X402blockchains/x402-registry/issues/new?template=project.yml)
 
-No command line is needed. You can prepare your proposal in your browser.
+[Facilitator application](https://github.com/X402blockchains/x402-registry/issues/new?template=facilitator.yml) · [Arc listings](https://github.com/X402blockchains/arc-x402-registry/issues/new/choose) · [Solana listings](https://github.com/X402blockchains/x402-solana-registry/issues/new/choose) · [Application help](https://github.com/X402blockchains/x402-registry/issues/new?template=application-help.yml)
 
 ## Three easy steps
 
-1. Fill in your details. Click “Submit your project”. Change `YOUR-PROJECT.md` to your project name, for example `my-agent.md`, and complete the short template.
-2. Send a pull request. Click GitHub’s green button to save your proposal. If GitHub offers to fork the repository, continue with that option. Then click Create pull request. Give it a title such as `List My Agent`.
-3. Wait for review. We check the project and reply on your pull request if anything is missing. You can edit the same proposal to provide updates.
+1. Sign in to your GitHub account and open the project form above. You do not need repository write access, a fork, a code upload, a payment or a private submission key.
+2. Complete the fields and select Submit new issue. Your issue is the application; you do not need to open a separate pull request.
+3. Keep the issue link. Maintainers review the details and ask for anything missing in that same thread. Reply there with corrections rather than opening a duplicate.
+
+If the website's Apply button brings you to the X402blockchains GitHub profile, use the Apply for a listing link at the top of that profile. You can also open the direct form above.
+
+If a form does not open, [open a blank issue](https://github.com/X402blockchains/x402-registry/issues/new), title it `[Listing] Your project name`, and include the details listed below. For a technical error, use [Application help](https://github.com/X402blockchains/x402-registry/issues/new?template=application-help.yml) with the affected public URL and error text. Remove secrets and personal information from screenshots.
+
+Existing proposal pull requests remain valid. Contributors who prefer a PR can fork this repository, add `proposals/your-project.md` using the fields below, and open a pull request. An issue application and a proposal PR are alternative submission routes.
 
 Using the website application too? Copy your pull-request link and paste it into your website application. Both should describe the same project. A submitted form or pull request does not automatically publish a listing.
 
