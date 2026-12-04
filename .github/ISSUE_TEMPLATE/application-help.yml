@@ -1,0 +1,40 @@
+name: Report an application problem
+description: Tell us where a listing application is blocked or a link is broken.
+title: "[Application help] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for submission problems, not a second application.
+        If you already have an issue or pull request, you may instead report the problem there.
+        Never share passwords, access keys, wallet signatures or private contact details.
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Affected public page URL
+      description: Remove private tokens, access keys and personal information from the URL.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the steps, the exact error, and what you expected. You can attach a screenshot after hiding personal information.
+    validations:
+      required: true
+  - type: input
+    id: application
+    attributes:
+      label: Existing issue or pull request
+      description: Paste the public link if you already submitted.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on desktop
